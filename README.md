@@ -5,7 +5,7 @@
 
 <br>
 
-I build Flutter apps where a wrong tap costs someone real money: crypto wallets, UPI payouts, NFC cards that sign transactions without ever exposing a seed phrase. Four years, 30+ apps, and the biggest one runs for 10,000+ people.
+I build Flutter apps where a wrong tap costs someone real money: crypto wallets, and NFC cards that unlock a wallet without ever exposing the seed phrase. Four years, 30+ apps, and 10K+ downloads on the biggest one.
 
 <br>
 
@@ -18,11 +18,11 @@ I build Flutter apps where a wrong tap costs someone real money: crypto wallets,
 $ flutter doctor --prapti
 Doctor summary (to see all details, hire me):
 [✓] Flutter         4+ yrs, stable channel, 30+ apps shipped
-[✓] Architecture    Clean Architecture · Bloc · Provider (and the GetX migration scars)
+[✓] Architecture    Provider · Bloc/Cubit · Clean Architecture (and the GetX migration scars)
 [✓] Security        RSA key storage · Keystore / Keychain · Secure Storage · JWT
-[✓] Web3            WalletConnect · DApp browser · NFC hardware signing
+[✓] Web3            WalletConnect · DApp browser · NFC card wallets
 [✓] Firebase        Auth · Firestore · FCM · Crashlytics
-[✓] AI automation   n8n · OpenAI   (n8n Hackathon 2025 winner)
+[✓] AI automation   n8n · OpenAI   (n8n Hackathon 2025 winner, team)
 [✓] Shipping        Play Store + App Store, zero critical bugs at launch
 [✓] Availability    Open to freelance projects and full-time roles
 
