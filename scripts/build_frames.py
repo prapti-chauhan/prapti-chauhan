@@ -110,7 +110,7 @@ def render(theme, days, login):
     out.append(mono.text(label, W - M - 7, ay - 9, 12, fill=t["accentText"], anchor="end"))
 
     # footer stats
-    cells = [("total", f"{total}"), ("longest streak", f"{longest}d"), ("current streak", f"{current}d"),
+    cells = [("total", f"{total}"), ("longest streak", f"{longest}d"),
              ("busiest", busiest), ("peak frame", f"{peak}")]
     x = M
     for k, v in cells:
